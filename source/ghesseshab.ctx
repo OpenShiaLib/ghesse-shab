@@ -1,0 +1,54 @@
+\usepath[{./Sections/}]
+\input{setups.ctx}
+
+\starttext 
+
+\input{coverpage.ctx}
+\input{preface.ctx}
+\startsection[title=سفر پیامبر] \input{sec1.ctx} \stopsection
+\startsection[title=تجمع در سقیفه] \input{sec2.ctx} \stopsection
+\startsection[title=جدال بر سر خلافت] \input{sec3.ctx} \stopsection
+\startsection[title=ورود ابوبکر و عمر] \input{sec4.ctx} \stopsection
+\startsection[title=اختلاف در سقیفه] \input{sec5.ctx} \stopsection
+\startsection[title=بازگشت به سنت جاهلی] \input{sec6.ctx} \stopsection
+\startsection[title=مکر و حیله عمر] \input{sec7.ctx} \stopsection
+\startsection[title=غصب مقام ولایت] \input{sec8.ctx} \stopsection
+\startsection[title=آغاز بدعت و فتنه] \input{sec9.ctx} \stopsection
+\startsection[title=کینه و انتقام جاهلی] \input{sec10.ctx} \stopsection
+\startsection[title=غصب منبر رسول خدا] \input{sec11.ctx} \stopsection
+\startsection[title=قرآن علی] \input{sec12.ctx} \stopsection
+\startsection[title=گفتگو با بنی هاشم] \input{sec13.ctx} \stopsection
+\startsection[title=بیعت اجباری] \input{sec14.ctx} \stopsection
+\startsection[title=بی‌وفایی یاران] \input{sec15.ctx} \stopsection
+\startsection[title=هجوم دوم به خانه وحی] \input{sec16.ctx} \stopsection
+\startsection[title=آتش زدن خانه وحی] \input{sec17.ctx} \stopsection
+\startsection[title=زبان شرم دارد] \input{sec18.ctx} \stopsection
+\startsection[title=شهادت حضرت محسن] \input{sec19.ctx} \stopsection
+\startsection[title=صبر علی] \input{sec20.ctx} \stopsection
+\startsection[title=پیمان شکنی مسلمانان] \input{sec21.ctx} \stopsection
+\startsection[title=مظلومیت علی] \input{sec22.ctx} \stopsection
+\startsection[title=فدایی راه ولایت] \input{sec23.ctx} \stopsection
+\startsection[title=غصب فدک] \input{sec24.ctx} \stopsection
+\startsection[title=جعل حدیث پیامبر] \input{sec25.ctx} \stopsection
+\startsection[title=ایجاد بدعت ها در دین] \input{sec26.ctx} \stopsection
+\startsection[title=شیطان ابوبکر] \input{sec27.ctx} \stopsection
+\startsection[title=توطئه قتل علی] \input{sec28.ctx} \stopsection
+\startsection[title=خطبه حضرت فاطمه] \input{sec29.ctx} \stopsection
+%\startsection[title=اصلاح شود] \input{sec30.ctx} \stopsection
+\startsection[title=جعل حدیث پیامبر] \input{sec31.ctx} \stopsection
+\startsection[title=توهین به اهل بیت پیامبر] \input{sec32.ctx} \stopsection
+\startsection[title=فریاد مظلومیت] \input{sec33.ctx} \stopsection
+\startsection[title=یاد دوران پیامبر] \input{sec34.ctx} \stopsection
+\startsection[title=بیت الاحزان] \input{sec35.ctx} \stopsection
+\startsection[title=خشم خدا و رسول خدا] \input{sec36.ctx} \stopsection
+\startsection[title=شفاعت و صبر علی] \input{sec37.ctx} \stopsection
+\startsection[title=وجهه سازی منافقین] \input{sec38.ctx} \stopsection
+\startsection[title=بدترشدن حال حضرت] \input{sec39.ctx} \stopsection
+\startsection[title=وداع حضرت زهرا] \input{sec40.ctx} \stopsection
+\startsection[title=شهادت حضرت زهرا] \input{sec41.ctx} \stopsection
+\startsection[title=یاد ظلم های به حضرت] \input{sec42.ctx} \stopsection
+\startsection[title=دفن شبانه حضرت] \input{sec43.ctx} \stopsection
+\startsection[title=فریادی در تاریخ] \input{sec44.ctx} \stopsection
+\startsection[title=سخن أخر] \input{colofon.ctx} \stopsection
+
+\stoptext
